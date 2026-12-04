@@ -100,6 +100,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [0350-intersection-of-two-arrays-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
