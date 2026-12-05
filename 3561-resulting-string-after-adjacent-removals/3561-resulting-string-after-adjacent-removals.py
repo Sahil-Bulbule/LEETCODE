@@ -1,4 +1,3 @@
-# the two neighbours of every letter
 near = {ch: {ascii_lowercase[i - 1], ascii_lowercase[i - 25]} for i, ch in enumerate(ascii_lowercase)}
 
 
