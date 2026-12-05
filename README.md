@@ -133,6 +133,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -251,6 +252,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -430,6 +432,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
 |  |
 | ------- |
