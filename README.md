@@ -339,10 +339,12 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0010-regular-expression-matching) |
+| [0206-reverse-linked-list](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0206-reverse-linked-list) |
 ## Linked List
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0002-add-two-numbers) |
+| [0206-reverse-linked-list](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0206-reverse-linked-list) |
 ## Manacher
 |  |
 | ------- |
