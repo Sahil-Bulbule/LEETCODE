@@ -345,6 +345,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0206-reverse-linked-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0237-delete-node-in-a-linked-list) |
 ## Manacher
 |  |
 | ------- |
