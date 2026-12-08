@@ -39,6 +39,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1882-process-tasks-using-servers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -161,6 +162,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [1352-product-of-the-last-k-numbers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 ## Sorting
 |  |
