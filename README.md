@@ -41,6 +41,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [2097-valid-arrangement-of-pairs](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2747-count-zero-request-servers) |
@@ -83,6 +84,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [1357-apply-discount-every-n-orders](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1357-apply-discount-every-n-orders) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -138,6 +140,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -531,4 +534,8 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0141-linked-list-cycle) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
