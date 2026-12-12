@@ -2,18 +2,17 @@ class Solution:
     def maxArea(self, height):
         left = 0
         right = len(height) - 1
-        max_water = 0
+        max_area = 0
 
-        while left < right:
+        while left < right :
             width = right - left
-            h = min(height[left], height[right])
-
+            h = min(height[left] , height[right])
             area = width * h
-            max_water = max(max_water, area)
+            max_area = max(max_area , area)
 
-            if height[left] < height[right]:
+            if height[left] < height[right] :
                 left += 1
-            else:
+            else :
                 right -= 1
 
-        return max_water
+        return max_area
