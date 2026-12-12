@@ -6,16 +6,20 @@ class Solution(object):
         :rtype: List[int]
         """
 
-        i = 0
-        j = len(numbers) - 1
+        left = 0
+        right = len(numbers) - 1
 
-        while i < j :
-            sum = numbers[i] + numbers[j]
+        while left < right :
 
-            if sum > target :
-                j = j - 1
-            elif sum < target :
-                i = i + 1
+            total = numbers[left] + numbers[right]
+
+            if total == target :
+                return [left + 1 , right + 1]
+
+            if total < target :
+                left += 1
+
             else :
-                return [i + 1 , j + 1]
+                right -= 1
+                
         
