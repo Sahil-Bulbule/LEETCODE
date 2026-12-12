@@ -13,6 +13,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [0015-3sum](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0015-3sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0027-remove-element) |
+| [0053-maximum-subarray](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0118-pascals-triangle) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [0010-regular-expression-matching](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0119-pascals-triangle-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0678-valid-parenthesis-string) |
@@ -332,6 +334,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0169-majority-element) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Counting
