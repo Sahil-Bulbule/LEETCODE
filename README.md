@@ -245,6 +245,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [0189-rotate-array](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0301-remove-invalid-parentheses) |
+| [0672-bulb-switcher-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1096-brace-expansion-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -344,6 +346,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | ------- |
 | [0268-missing-number](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Divide and Conquer
@@ -488,6 +491,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1254-number-of-closed-islands) |
