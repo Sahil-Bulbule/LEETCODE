@@ -72,6 +72,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3886-sum-of-sortable-integers) |
 | [3934-smallest-unique-subarray](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3934-smallest-unique-subarray) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
@@ -218,6 +220,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Search
@@ -525,6 +528,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [2295-replace-elements-in-an-array](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3842-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
