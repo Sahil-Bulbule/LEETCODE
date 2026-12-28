@@ -79,6 +79,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -200,6 +201,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [2256-minimum-average-difference](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3364-minimum-positive-sum-subarray) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
