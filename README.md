@@ -232,6 +232,7 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0287-find-the-duplicate-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1201-ugly-number-iii](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/1201-ugly-number-iii) |
@@ -618,4 +619,8 @@ A collection of LeetCode questions which i will solved.... and this is topic / p
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sahil-Bulbule/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
